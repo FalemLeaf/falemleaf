@@ -26,24 +26,15 @@
 
 <div align="center">
 
-<a href="https://github.com/hocha113/CalamityOverhaul">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=hocha113&repo=CalamityOverhaul&hide_border=true&title_color=22D3EE&icon_color=A78BFA&text_color=C9D1D9&bg_color=0D1117" alt="CalamityOverhaul" />
+<a href="https://github.com/FalemLeaf/ExoWeaponry.mod">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=falemleaf&repo=exoweaponry.mod&hide_border=true&title_color=22D3EE&icon_color=A78BFA&text_color=C9D1D9&bg_color=0D1117" alt="Exo Weaponry Mod" />
 </a>
-<a href="https://github.com/hocha113/InnoVault">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=hocha113&repo=InnoVault&hide_border=true&title_color=22D3EE&icon_color=A78BFA&text_color=C9D1D9&bg_color=0D1117" alt="InnoVault" />
-</a>
-
-</div>
-
-<h3 align="center">联系 · Connect</h3>
-
-<div align="center">
-
-<a href="https://space.bilibili.com/441452460">
-  <img src="https://img.shields.io/badge/Bilibili-00A1D6?style=flat-square&logo=bilibili&logoColor=white" alt="Bilibili" />
+<a href="https://github.com/FalemLeaf/exo-weaponry.com">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=falemleaf&repo=exo-weaponry.com&hide_border=true&title_color=22D3EE&icon_color=A78BFA&text_color=C9D1D9&bg_color=0D1117" alt="Exo Weaponry Site" />
 </a>
 
 </div>
+
 
 <!-- ===================== FOOTER ===================== -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:7C3AED,100:0B1026&height=90&section=footer" alt="footer" />
