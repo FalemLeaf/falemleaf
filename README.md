@@ -9,13 +9,8 @@
 
 <img src="https://img.shields.io/github/followers/falemleaf?label=Followers&style=flat-square&color=22D3EE&logo=github&logoColor=white" alt="followers" />
 <img src="https://img.shields.io/github/stars/falemleaf/ExoWeaponry.mod?label=ExoWeaponry.mod&style=flat-square&color=F59E0B&logo=github&logoColor=white" alt="stars" />
-
 </div>
-
-<h3 align="center">STATUS</h3>
-
 <div align="center">
-
 <img height="158" src="profile/stats.svg" alt="stats" />
 <img height="158" src="profile/streak.svg" alt="streak" />
 
@@ -24,7 +19,6 @@
 <h3 align="center">Repositories</h3>
 
 <div align="center">
-
 <a href="https://github.com/FalemLeaf/ExoWeaponry.mod">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=falemleaf&repo=exoweaponry.mod&hide_border=false&title_color=E6FFED&icon_color=A78BFA&text_color=95CCC9&bg_color=0000" alt="Exo Weaponry Mod" />
 </a>
