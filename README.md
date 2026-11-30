@@ -17,7 +17,7 @@
 
 <div align="center">
 
-<img height="158" src="https://github-readme-stats.vercel.app/api?username=falemleaf&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&title_color=EEF7F5&icon_color=A78BFA&text_color=53AC97&bg_color=0000" alt="stats" />
+<img height="158" src="https://github-readme-stats.vercel.app/api?username=falemleaf&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=rank&title_color=EEF7F5&icon_color=A78BFA&text_color=53AC97&bg_color=0000" alt="stats" />
 
 <img height="158" src="https://streak-stats.demolab.com/?user=FalemLeaf&hide_border=true&background=0000&ring=004714&fire=00FF48&currStreakLabel=2EFF69&sideLabels=2EFF69&dates=8AFFAB&currStreakNum=2EFF69&sideNums=C9D1D9&stroke=F88379" alt="streak" />
 
