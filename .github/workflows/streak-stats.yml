@@ -22,7 +22,13 @@ jobs:
           options: user=${{ github.repository_owner }}&hide_border=true&background=0000&ring=004714&fire=00FF48&currStreakLabel=2EFF69&sideLabels=2EFF69&dates=8AFFAB&currStreakNum=2EFF69&sideNums=C9D1D9&stroke=F88379&disable_animations=true
           path: profile/streak.svg
           token: ${{ secrets.STREAK_STATS_TOKEN }}
-
+      - name: Generate stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=rank&title_color=EEF7F5&icon_color=A78BFA&text_color=53AC97&bg_color=0000
+          path: profile/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit card
         run: |
           git config user.name "github-actions[bot]"
