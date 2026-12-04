@@ -13,20 +13,8 @@
 <div align="center">
 <img height="158" src="profile/stats.svg" alt="stats" />
 <img height="158" src="profile/streak.svg" alt="streak" />
-
 </div>
 
-<h3 align="center">Repositories</h3>
-
-<div align="center">
-<a href="https://github.com/FalemLeaf/ExoWeaponry.mod">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=falemleaf&repo=exoweaponry.mod&hide_border=false&title_color=E6FFED&icon_color=A78BFA&text_color=95CCC9&bg_color=0000" alt="Exo Weaponry Mod" />
-</a>
-<a href="https://github.com/FalemLeaf/exo-weaponry.com">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=falemleaf&repo=exo-weaponry.com&hide_border=false&title_color=E6FFED&icon_color=A78BFA&text_color=95CCC9&bg_color=0000" alt="Exo Weaponry Site" />
-</a>
-
-</div>
 
 <!-- ===================== FOOTER ===================== -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:8B0000,50:FF2400,100:8B0000&section=footer" alt="footer" />
