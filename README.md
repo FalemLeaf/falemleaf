@@ -2,14 +2,6 @@
 <a href="https://github.com/falemleaf">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B0000,50:FF2400,100:8B0000&height=170&section=header&text=FalemLeaf&fontSize=68&fontColor=FFFFFF&animation=twinkling&fontAlignY=42&desc=Status%20%7C%20Beginner%20Mod%20Developer&descAlignY=66&descSize=16" alt="FalemLeaf" />
 </a>
-
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1300&color=CC9595&center=true&vCenter=true&width=680&height=46&lines=Hytale+%2F+Exo+Weaponry+Mod+Creator)](https://github.com/falemleaf)
-
-<img src="https://img.shields.io/github/followers/falemleaf?label=Followers&style=flat-square&color=22D3EE&logo=github&logoColor=white" alt="followers" />
-<img src="https://img.shields.io/github/stars/falemleaf/ExoWeaponry.mod?label=ExoWeaponry.mod&style=flat-square&color=F59E0B&logo=github&logoColor=white" alt="stars" />
-</div>
 <div align="center">
 <img height="158" src="profile/stats.svg" alt="stats" />
 <img height="158" src="profile/streak.svg" alt="streak" />
